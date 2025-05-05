@@ -1,1 +1,1 @@
-## Realtime Chat(수파베이스 파트)
+## [Realtime Chat(수파베이스 파트)](https://github.com/rlaugs15/next14-carrot-market/wiki/Realtime-Chat(%EC%88%98%ED%8C%8C%EB%B2%A0%EC%9D%B4%EC%8A%A4-%ED%8C%8C%ED%8A%B8))
